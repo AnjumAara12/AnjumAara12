@@ -1,29 +1,99 @@
-Hello
-Iam  Anjum Aara an IT professional with 7+ years of experience in cloud computing and DevOps, specializing in Microsoft Azure (IaaS, PaaS), AWS, and Azure DevOps. Expertise spans cloud infrastructure management, automation with Terraform and PowerShell, and containerization with Docker and Kubernetes. Proficient in designing and deploying scalable solutions, implementing CI/CDpipelines, and driving cost-effective cloud governance. Adept at streamlining infrastructure operations and delivering secure, high-performance systemsaligned with business goals
+# Hi 👋, I'm Anjum Aara
 
-MY SKILLS Set Includes:
+### Senior DevOps Engineer | Cloud Engineer | Automation Engineer
 
-IndustrySkills:
+I am a Cloud and DevOps professional with 8+ years
+of IT experience specializing in cloud infrastructure,
+automation, CI/CD, and platform operations.
 
-●	Cloud Infrastructure Management (Azure, AWS)
-●	DevOps Automation(Terraform, Azure DevOps, Jenkins)
-●	CI/CD Pipeline Implementation
-●	Infrastructure as Code(ARM Templates, Terraform, Chef)
-●	Containerization&Orchestration (Docker, Kubernetes)
-●	Cloud Cost Optimization & Governance
-●	Worked on migration 
+My experience includes Microsoft Azure, AWS,
+Terraform, Jenkins, Azure DevOps, Docker,
+Kubernetes, and PowerShell.
 
-TechnicalSkills:
+I am passionate about building scalable,
+secure, and automated cloud infrastructure.
 
-●	Cloud Platforms:Microsoft Azure, AWS
-●	DevOps Tools:AzureDevOps, Jenkins, Git
-●	Scripting Languages:PowerShell, Python, Shell
-●	IaC Tools: Terraform,ARM Templates, Chef
-●	Containerization: Docker, Kubernetes
-●	Monitoring & Automation: Azure Alerts, Logic Apps, Performance Metrics
+---
 
-ProfessionalSkills:
+## 🛠️ Technical Skills
 
-●	ProblemSolving&Troubleshooting
-●	Agile&Cross-Functional Collaboration
-●	InfrastructurePlanning&Optimization
+### ☁️ Cloud Platforms
+- Microsoft Azure
+- Amazon Web Services (AWS)
+
+### 🚀 DevOps & CI/CD
+- Azure DevOps
+- Jenkins
+- GitHub Actions
+- Git
+
+### 🏗️ Infrastructure as Code
+- Terraform
+- ARM Templates
+- Chef
+
+### 🐳 Containers & Orchestration
+- Docker
+- Kubernetes
+- Helm
+
+### 💻 Scripting & Automation
+- PowerShell
+- Python
+- Shell Scripting
+
+### 🔍 Monitoring & Operations
+- Azure Monitoring
+- Cloud Infrastructure Troubleshooting
+- Infrastructure Migration
+- Cloud Governance
+
+---
+
+## 🚀 Featured Projects
+
+### 1. AWS AI Agent Platform
+
+[View Project](https://github.com/AnjumAara12/aws_ai_agent_poc/pulls)
+
+A proof-of-concept AI platform demonstrating:
+
+- Amazon Bedrock integration
+- FastAPI backend
+- Amazon EKS
+- Terraform infrastructure
+- Docker and Helm
+- GitHub Actions CI/CD
+
+### 2. Azure Landing Zone
+
+[View Project](https://github.com/AnjumAara12/lzazure)
+
+Terraform-based Azure infrastructure project
+covering resource groups, networking,
+and infrastructure provisioning.
+
+---
+
+## 🌱 Currently Learning
+
+- Generative AI
+- AI Agents
+- Python and FastAPI
+- AI Platform Engineering
+- Cloud Architecture
+
+---
+
+## 🎯 Areas of Interest
+
+- Senior DevOps Engineering
+- Cloud Platform Engineering
+- Infrastructure Automation
+- AI Platform Engineering
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL
